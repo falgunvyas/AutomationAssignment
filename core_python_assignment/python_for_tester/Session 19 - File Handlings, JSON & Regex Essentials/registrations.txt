@@ -1,0 +1,4 @@
+Aarav Mehta,NTC Vadodara,Code Sprint,9825012345,aarav.mehta@example.com
+Riya Patel,Parul University,UI Hackathon,9876543210,riya.patel@example.com
+Meera Joshi,SVNIT,Data Quest,9123456789,meera.joshi@example.com
+Devansh Rao,NTC Vadodara,Quiz Bowl,8899776655,devansh.rao@example.com

@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Aarav Mehta",
+        "college": "NTC Vadodara",
+        "event": "Code Sprint",
+        "mobile": "9825012345",
+        "email": "aarav.mehta@example.com"
+    },
+    {
+        "name": "Riya Patel",
+        "college": "Parul University",
+        "event": "UI Hackathon",
+        "mobile": "9876543210",
+        "email": "riya.patel@example.com"
+    },
+    {
+        "name": "Meera Joshi",
+        "college": "SVNIT",
+        "event": "Data Quest",
+        "mobile": "9123456789",
+        "email": "meera.joshi@example.com"
+    },
+    {
+        "name": "Devansh Rao",
+        "college": "NTC Vadodara",
+        "event": "Quiz Bowl",
+        "mobile": "8899776655",
+        "email": "devansh.rao@example.com"
+    }
+]
